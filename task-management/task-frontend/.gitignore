@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Logs
 logs
 *.log
@@ -8,10 +7,14 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-node_modules
+# Node modules and build output
+node_modules/
 dist
 dist-ssr
 *.local
+
+# Environment files
+.env
 
 # Editor directories and files
 .vscode/*
@@ -23,8 +26,3 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-node_modules/
-=======
-node_modules/
-.env
->>>>>>> 6681066a7b072b9d2643f6221e177aa3e021f7f3
